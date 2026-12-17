@@ -1,9 +1,5 @@
 import { useState } from "react";
 
-function formatPrice(price) {
-  return `${price} DKK`;
-}
-
 // Destructuring: { name, price } instead of props.name and props.price
 export default function ProductCard({ name, category, price, image, stock }) {
   const [isFavorite, setIsFavorite] = useState(false);
@@ -35,7 +31,7 @@ export default function ProductCard({ name, category, price, image, stock }) {
       </div>
       <p className="product-card__category">{category}</p>
       <h2 className="product-card__name">{name}</h2>
-      <p className="product-card__price">{formatPrice(price)}</p>
+      <p className="product-card__price">{price} DKK</p>
     </article>
   );
 }
