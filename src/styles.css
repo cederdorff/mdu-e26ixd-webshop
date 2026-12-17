@@ -119,6 +119,41 @@ main {
   font-size: 0.85rem;
 }
 
+/* Badge and favorite button sit on top of the image */
+.product-card__media {
+  position: relative;
+}
+
+.product-card__badge {
+  position: absolute;
+  top: var(--space-s);
+  left: var(--space-s);
+  padding: 4px 12px;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.product-card__favorite {
+  position: absolute;
+  top: var(--space-s);
+  right: var(--space-s);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-accent);
+  cursor: pointer;
+}
+
+.product-card__favorite svg {
+  width: 22px;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
 /* Responsive: more columns on larger screens */
 @media (min-width: 768px) {
   .product-grid {

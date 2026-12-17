@@ -21,6 +21,7 @@ export default function App() {
               category={product.category}
               price={product.price}
               image={product.image}
+              stock={product.stock}
             />
           ))}
         </section>

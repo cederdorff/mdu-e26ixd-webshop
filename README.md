@@ -7,6 +7,7 @@ Der er én branch pr. undervisningsgang, og hver branch bygger videre på den fo
 | Branch | Gang | Nyt |
 | --- | --- | --- |
 | `race-02-components-props` | RACE 2: React - Components, Props & lister | Samme side som i RACE 1, nu i React: `Header`, `Footer`, `ProductCard` med props og `map()` |
+| `race-03-state` | RACE 3: React - State & conditional rendering | Favorit-hjerte med `useState` og `aria-pressed`, og "Sold out"-badge med `stock === 0 &&` |
 
 Produkterne ligger i `src/data/products.js`, og al CSS ligger i én fil, `src/styles.css`, ligesom i RACE 1.
 
